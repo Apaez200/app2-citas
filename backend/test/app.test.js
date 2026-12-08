@@ -80,5 +80,15 @@ test('GET /hello responds with the hello message', async () => {
   const app = createApp({ db: fakeDb(null), config: { ...config, hello: 'Hola' }, jwtSecret: SECRET });
   const res = await request(app, 'GET', '/hello');
   assert.strictEqual(res.status, 200);
-  assert.strictEqual(res.json.message, 'Hola');
+  assert.strictEqual(res.json.saludo, 'Hola');
+});
+
+test('GET /hello reports HTTPS when behind the proxy', async () => {
+  const app = createApp({ db: fakeDb(null), config, jwtSecret: SECRET });
+  const server = app.listen(0);
+  try {
+    const res = await fetch(`http://127.0.0.1:${server.address().port}/hello`, { headers: { 'x-forwarded-proto': 'https' } });
+    const json = await res.json();
+    assert.match(json.conexion, /HTTPS/);
+  } finally { server.close(); }
 });
