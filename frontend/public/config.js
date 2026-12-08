@@ -1,8 +1,8 @@
 window.APP_CONFIG = {
-  "api": "api-2",
-  "name": "CitaFácil jsjsjs",
-  "tagline": "Agenda de citas para consultorios y estéticas",
-  "color": "#0d9488",
+  "api": "api-https-alexis-pmng",
+  "name": "PMNG",
+  "tagline": "Proyecto PMNG de Alexis sobre HTTPS",
+  "color": "#16a34a",
   "userRoleLabel": "Cliente",
   "labels": {
     "catalog": "Servicios",
