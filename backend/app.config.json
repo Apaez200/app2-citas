@@ -1,5 +1,5 @@
 {
-  "name": "CitaFácil",
+  "name": "PMNG",
   "statuses": [
     "pendiente",
     "confirmada",
@@ -19,5 +19,8 @@
       "Corte y peinado",
       "Servicio de estética"
     ]
-  ]
+  ],
+  "owner": "Alexis",
+  "route": "https-alexis-pmng",
+  "hello": "Hola mundo! API PMNG de Alexis respondiendo por HTTPS"
 }
