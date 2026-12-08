@@ -1,13 +1,13 @@
 {
-  "name": "CitaFácil",
-  "short_name": "CitaFácil",
-  "description": "Agenda de citas para consultorios y estéticas",
+  "name": "PMNG Alexis",
+  "short_name": "PMNG",
+  "description": "Proyecto PMNG de Alexis sobre HTTPS",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "lang": "es",
   "background_color": "#f4f6fb",
-  "theme_color": "#0d9488",
+  "theme_color": "#16a34a",
   "icons": [
     {
       "src": "icon-192.png",
