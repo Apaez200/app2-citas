@@ -1,0 +1,30 @@
+/* ===== Tema Alexis: glassmorphism, verde, redondeado ===== */
+.auth-alexis { position: relative; overflow: hidden; font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  background: linear-gradient(160deg, #052e16 0%, #15803d 45%, #4ade80 100%); grid-template-columns: 1fr; }
+.auth-alexis::before, .auth-alexis::after { content: ''; position: absolute; border-radius: 50%; filter: blur(8px); opacity: .55;
+  animation: pmng-float 9s ease-in-out infinite alternate; }
+.auth-alexis::before { width: 420px; height: 420px; background: #a3e635; top: -140px; left: -120px; }
+.auth-alexis::after { width: 340px; height: 340px; background: #22d3ee; bottom: -120px; right: -80px; animation-delay: -4s; }
+@keyframes pmng-float { to { transform: translate(40px, 30px) scale(1.08); } }
+.auth-alexis .auth-hero { position: relative; z-index: 1; text-align: center; color: #fff; margin-bottom: -.5rem; }
+.auth-alexis .auth-badge { display: inline-block; background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.35);
+  padding: .3rem .9rem; border-radius: 999px; font-size: .8rem; backdrop-filter: blur(6px); }
+.auth-alexis .auth-hero h2 { font-size: 2.2rem; margin: .6rem 0 .2rem; }
+.auth-alexis .auth-hero p { margin: 0; opacity: .9; }
+.auth-alexis .auth-hero ul { display: none; }
+.auth-alexis .auth-card { position: relative; z-index: 1; width: min(400px, 100%); border-radius: 28px; color: #fff;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35); backdrop-filter: blur(18px);
+  box-shadow: 0 25px 60px rgba(0,0,0,.25); text-align: center; }
+.auth-alexis .logo { margin: 0 auto 1rem; width: 72px; height: 72px; border-radius: 50%; font-size: 1.8rem;
+  background: linear-gradient(135deg, #bef264, #22c55e); color: #052e16; box-shadow: 0 8px 20px rgba(0,0,0,.2); }
+.auth-alexis .auth-card h1 { color: #fff; } .auth-alexis .auth-card p.tag { color: rgba(255,255,255,.8); }
+.auth-alexis .tabs { background: rgba(0,0,0,.18); border-radius: 999px; }
+.auth-alexis .tabs button { border-radius: 999px; color: rgba(255,255,255,.75); }
+.auth-alexis .tabs button.active { background: #fff; color: #166534; }
+.auth-alexis form { text-align: left; }
+.auth-alexis label { color: rgba(255,255,255,.9); padding-left: .9rem; }
+.auth-alexis input { border-radius: 999px; padding: .8rem 1.1rem; background: rgba(255,255,255,.92); border: 0; color: #052e16; }
+.auth-alexis .btn.block { border-radius: 999px; padding: .9rem; font-size: 1.05rem; font-weight: 700; color: #052e16;
+  background: linear-gradient(90deg, #bef264, #4ade80); box-shadow: 0 10px 25px rgba(0,0,0,.2); }
+.auth-alexis .btn.block:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.auth-alexis .field-error { color: #fecaca; }
