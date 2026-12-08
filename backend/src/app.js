@@ -57,15 +57,19 @@ function createApp({ db, config, jwtSecret, loginLimit = 10 }) {
     }
   });
 
-  // ---------- hello (public, demo HTTPS) ----------
+  // ---------- hola (publico, demo HTTPS) ----------
   app.get('/hello', (req, res) => {
+    const https = (req.get('x-forwarded-proto') || req.protocol) === 'https';
     res.json({
-      message: config.hello || 'Hello World',
-      project: config.name,
-      owner: config.owner || null,
-      route: config.route || null,
-      protocol: req.get('x-forwarded-proto') || req.protocol,
-      time: new Date().toISOString(),
+      saludo: config.hello || 'Hola Mundo',
+      autor: 'Alexis Jesus Apaez Sotelo',
+      proyecto: 'PMNG',
+      ruta: config.route || null,
+      estado: 'en linea',
+      conexion: https ? 'segura (HTTPS / TLS)' : 'no segura',
+      endpoints: ['/hello', '/health', '/auth/login', '/auth/register'],
+      servidor: { plataforma: process.platform, node: process.version },
+      fecha: new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' }),
     });
   });
 
