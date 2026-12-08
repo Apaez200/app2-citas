@@ -1,6 +1,6 @@
 window.APP_CONFIG = {
   "api": "api-2",
-  "name": "CitaFácil",
+  "name": "CitaFácil jsjsjs",
   "tagline": "Agenda de citas para consultorios y estéticas",
   "color": "#0d9488",
   "userRoleLabel": "Cliente",
